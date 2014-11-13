@@ -14,7 +14,7 @@ https://developers.facebook.com/
 - Site URL has to be one of the domains
 - Mobile Site URL has to be one of the domains
 - These don't seem to matter to get FB working
-- 
+
 #### Mobile config
 - Add platform iOS and Android if needed
 - iOS has to have bundle ID set to your com identifier
