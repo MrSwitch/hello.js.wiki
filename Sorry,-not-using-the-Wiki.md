@@ -1,1 +1,0 @@
-Please refer to http://adodson.com/hello.js for information and live demos. Thanks!
