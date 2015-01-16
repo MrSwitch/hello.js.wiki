@@ -1,15 +1,17 @@
-* [Discussions at Gitter](https://gitter.im/MrSwitch/hello.js)`
-* [FAQ on Stackoverflow](http://stackoverflow.com/questions/tagged/hello.js)`
+* [Discussions at Gitter](https://gitter.im/MrSwitch/hello.js)
+* [FAQ on Stackoverflow](http://stackoverflow.com/questions/tagged/hello.js)
 
-Please share your involvement with HelloJS below
+***
+How do you use Hello.js ? - [share here](https://github.com/MrSwitch/hello.js/wiki/HelloJS-Help-and-Support/_edit)
+***
 
-# Donations
-Thanks to the following people who have made donations to the project, so far 110 USD. The monies will help the project pay for the road ahead (more on that to come)
+## Donations
+Thanks to the following people who have made donations to the project, so far 110 USD. The monies be used to fund a dedicated site, proxy
 
 * Simone Kalb
 * Lindsay Ridgeway	
 
 
-# Projects using HelloJS
+## Projects using HelloJS
 
 [SplashySplashy](http://splashysplashy.com/) - Finds friends on the network using HelloJS
