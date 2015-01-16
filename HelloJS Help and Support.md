@@ -6,7 +6,7 @@ How do you use Hello.js ? - [share here](https://github.com/MrSwitch/hello.js/wi
 ***
 
 ## Donations
-Thanks to the following people who have made donations to the project, so far 110 USD. The monies be used to fund a dedicated site, proxy
+Thanks to the following people who have made donations to the project, so far 110 USD. The monies will be used to fund future plans.
 
 * Simone Kalb
 * Lindsay Ridgeway	
