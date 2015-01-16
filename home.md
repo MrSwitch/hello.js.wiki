@@ -1,3 +1,5 @@
+# HelloJS Help and Support
+
 * [Discussions at Gitter](https://gitter.im/MrSwitch/hello.js)
 * [FAQ on Stackoverflow](http://stackoverflow.com/questions/tagged/hello.js)
 
