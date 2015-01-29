@@ -7,7 +7,8 @@ If you are having problems implementing HelloJS please reach out to these servic
 
 # Issues
 
-Do use [github issues](https://github.com/MrSwitch/hello.js/issues) to help improve the quality of the project. Do not discuss individual implementation problems as you will be referred to the community links on this page.
+* Do use [github issues](https://github.com/MrSwitch/hello.js/issues) to help improve the quality of the project.
+* Do **not** use github issues to discuss individual implementation problems - please refer to the community links above.
 
 
 ***
